@@ -1,0 +1,18 @@
+React
+Virtul DOM= es mantenible, 
+Porque lo crea
+
+competencia de react= Vue, angular, svelt
+componente funcional= regresa codigo jsx
+componente class= regresa codigo jsx
+que es el estado= informacion que guarda un componente en ciclo de vida en app
+hooks
+usestate= crear variables de estado, crear estados con la interaccion del usuario.
+usecontext= para definir estados globales y compartir el estado entre multiples niveles.
+props= parametros que recibe un componente funcional, estados, funciones. 
+propdrilling= pasar props. 
+useeffect= para estados que cambian solos(notificaciones). 
+lifestate=
+stateless=Son componentes simples que no tienen su propio estado interno.
+stateful=Son componentes que tienen su propio estado interno.
+levantar estado= estado enviado desde app por props.
