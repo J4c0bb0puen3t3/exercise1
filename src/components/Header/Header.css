@@ -1,5 +1,22 @@
 .header{
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    font-size: 32px;
-    color: red; 
-};
+  min-height: 120px;
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  /* Use RGBA to specify opacity */
+  border-bottom: 1px solid rgba(84, 84, 84, 0.7);
+}
+
+.header_logo {
+  width: 80px;
+  height: 80px;
+  margin-left: 20px;
+  border-radius: 50%;
+}
+
+.header__title {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 600;
+  margin-left: 40px;
+}

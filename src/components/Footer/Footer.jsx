@@ -1,14 +1,13 @@
 import "./Footer.css";
 import CopyRight from "../Row/CopyRight";
 
-function Footer({companyName, setCompanyName}) {
+function Footer() {
     return ( 
         <footer className="footer">
-            <h1 className="footer_title">{companyName}</h1>
-            <button onClick={() => setCompanyName('META Networks')}>
-                Change Company Name
-            </button>
-            <p><CopyRight /></p>
+            <h1 className="footer_title">@CopyRight</h1>
+            <div className="footer-content">
+                <CopyRight />
+            </div>
         </footer>
      );
 };
